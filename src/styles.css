@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.my-button {
+    @apply mt-4 bg-green-500 text-white px-4 py-2 rounded;
+}
+
+.container {
+    @apply bg-gray-900 h-screen flex flex-col  items-center justify-center;
+}
+
+.header {
+    @apply text-3xl text-white font-bold underline;
+}
+
+.my-text {
+    @apply mt-4 text-white text-lg flex flex-col items-center justify-center;
+
+}
