@@ -1,4 +1,4 @@
-import { Input } from "../Design/Input";
+import { Form } from "../Design/Form";
 import { useNavigate } from "react-router-dom";
 
 export const Homepage = () => {
@@ -25,18 +25,21 @@ export const Homepage = () => {
 
     return (
 
-    
-    <section className="container">
-      <h1 className="header">Uber Calculator</h1>
-        <span className="my-text">
-            {inputs.map((input) => (
-                <Input key={input} name={input} />
-            ))}
+    <Form />
 
-            <button 
-                className="my-button"
-                onClick={handleClick}>Calculate</button>
-        </span>
-    </section>
+    
+    // <section className="container">
+    //   <h1 className="header">Uber Calculator</h1>
+    //     <span className="my-text">
+    //         {inputs.map((input) => (
+    //             <Input key={input} name={input} />
+    //         ))}
+
+    //         <button 
+    //             className="my-button"
+    //             onClick={handleClick}>Calculate
+    //         </button>
+    //     </span>
+    // </section>
   );
 };
